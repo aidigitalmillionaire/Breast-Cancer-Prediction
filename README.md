@@ -72,3 +72,12 @@ Fork this repo, create a new branch, and submit a pull request.
 # 📜 License
 
 This project is open-source and available under the MIT License.
+
+## 💻 Run Locally
+
+Clone the project:
+
+```bash
+git clone https://github.com/aidigitalmillionaire/Breast-Cancer-Prediction.git
+cd Breast-Cancer-Prediction
+
